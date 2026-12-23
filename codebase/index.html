@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!--
+  Seamless All-in-One Page - Web Development Laboratory (RU-100-01-00002-V2, Set B)
+  Student: Mohammad Afridi | ERP: RU-26-02799
+  Renders all five practicals directly in one single scrollable page (no iframes),
+  while preserving each practical as its own standalone file/folder.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Lab – All 5 Practicals | Mohammad Afridi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0fdfa;
+      color: #132a2e;
+      line-height: 1.65;
+    }
+    .master-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #0f3d3e;
+      border-bottom: 3px solid #14b8a6;
+      box-shadow: 0 4px 12px rgba(15, 61, 62, 0.22);
+    }
+    .master-nav-inner {
+      max-width: 1140px;
+      width: 92%;
+      margin: 0 auto;
+      padding: 12px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
